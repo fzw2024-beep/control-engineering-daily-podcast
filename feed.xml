@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>控制工程前沿日报</title>
+    <link>https://fzw2024-beep.github.io/control-engineering-daily-podcast/</link>
+    <atom:link href="https://fzw2024-beep.github.io/control-engineering-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>每日控制工程、电机控制、运动控制、电力电子与机器人控制前沿动态，中文播报。</description>
+    <language>zh-CN</language>
+    <itunes:author>Muse</itunes:author>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>控制工程前沿日报 2026-12-09</title>
+      <description>纵向氮化镓牵引逆变器首次装车上路，SiC/GaN卓越中心落地印度；另有三篇新论文：人形机器人搬重物、轮腿机器人断肢自救、球板平台PID控制实测。</description>
+      <pubDate>Tue, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-09</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-09.mp3" length="4280574" type="audio/mpeg"/>
+      <itunes:duration>4:26</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-08</title>
+      <description>三菱电机 0.081 秒解魔方背后的高速运动控制、罗克韦尔与英伟达的离线 PLC 智能体，以及三篇新论文：大模型直接控机器的瓶颈、电机故障诊断的模型空间理论、四旋翼能量受限安全控制。</description>
+      <pubDate>Mon, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-08</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-08.mp3" length="4337790" type="audio/mpeg"/>
+      <itunes:duration>4:29</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-07</title>
+      <description>Muse 播报每日控制工程动态：腿式机器人一体化关节出口管制、NSK 人形执行器全系列，以及 arXiv 新论文可微预测电流控制、无传感器 IPMSM 控制与 DexScale。</description>
+      <pubDate>Sun, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-07</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-07.mp3" length="4938750" type="audio/mpeg"/>
+      <itunes:duration>5:07</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-06</title>
+      <description>Muse 播报每日控制工程动态：意法半导体氮化镓与硅关节驱动板对照、开源 BPI-JC10 关节驱动，以及 arXiv 新论文 Zero-Tracker、L2D 与有界反射抓取。</description>
+      <pubDate>Sat, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-06</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-06.mp3" length="5190270" type="audio/mpeg"/>
+      <itunes:duration>5:23</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-05</title>
+      <description>Muse 播报每日控制工程动态：氮化镓功率器件走进人形机器人关节、英飞凌谈人形机器人机械瓶颈，以及 arXiv 新论文 Thor2、MotionRelay 与带安全约束的运动跟踪。</description>
+      <pubDate>Fri, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-05</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-05.mp3" length="5414910" type="audio/mpeg"/>
+      <itunes:duration>5:37</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-04</title>
+      <description>华岩机器人七轴人形机械臂与现代摩比斯机器人灵巧手两条新闻，另聊神经能量泵浦阻尼、人形机器人连杆动力学与均匀绞线执行器三篇新论文。</description>
+      <pubDate>Thu, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-04</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-04.mp3" length="4744062" type="audio/mpeg"/>
+      <itunes:duration>4:55</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-03</title>
+      <description>施耐德与台达联手开发下一代运动技术、三星人形机器人自换电实现 24/7 运行，另有三篇 arXiv 新论文：跨本体泛化的 OmniAct、四足机器人伺服延迟诊断与电机驱动 PI 速度环设计。</description>
+      <pubDate>Wed, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-03.mp3" length="4660350" type="audio/mpeg"/>
+      <itunes:duration>4:50</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-02（试听版）</title>
+      <description>试听版：两条产业新闻加三篇 arXiv 新论文。Melexis 发布 MLX81352/81354 车用 LIN 电机驱动芯片，面向电动车热管理执行器；英伟达 Halos 机器人安全平台通过 TÜV IEC 61508 功能安全认证。论文部分：DiffSAM、Supervise, Intervene, Improve、DiffNeuSim。</description>
+      <pubDate>Tue, 02 Dec 2026 07:16:55 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-02</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-02.mp3" length="4158462" type="audio/mpeg"/>
+      <itunes:duration>4:18</itunes:duration>
+    </item>
+  </channel>
+</rss>
