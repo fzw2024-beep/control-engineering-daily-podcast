@@ -10,6 +10,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-10</title>
+      <description>富士通多机器人协同操作系统发布，人形机器人出货量持续攀升；另有三篇新论文：MPC 在线异常恢复、冻结 VLA 策略推理时引导、人形机器人全身操作基准。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-10</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-10.mp3" length="5839614" type="audio/mpeg"/>
+      <itunes:duration>6:03</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-09</title>
       <description>纵向氮化镓牵引逆变器首次装车上路，SiC/GaN卓越中心落地印度；另有三篇新论文：人形机器人搬重物、轮腿机器人断肢自救、球板平台PID控制实测。</description>
       <pubDate>Tue, 09 Dec 2026 00:00:00 GMT</pubDate>
