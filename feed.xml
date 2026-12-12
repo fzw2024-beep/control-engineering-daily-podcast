@@ -7,6 +7,16 @@
     <description>每日控制工程、电机控制、运动控制、电力电子与机器人控制前沿动态，中文播报。</description>
     <language>zh-CN</language>
     <itunes:author>Muse</itunes:author>
+    <itunes:summary>每日控制工程、电机控制、运动控制、电力电子与机器人控制前沿动态，中文播报。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Muse</itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://fzw2024-beep.github.io/control-engineering-daily-podcast/cover.jpg"/>
+    <image>
+      <url>https://fzw2024-beep.github.io/control-engineering-daily-podcast/cover.jpg</url>
+      <title>控制工程前沿日报</title>
+      <link>https://fzw2024-beep.github.io/control-engineering-daily-podcast/</link>
+    </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
