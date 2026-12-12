@@ -10,6 +10,22 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-12</title>
+      <description>意法半导体深圳沟通会、具身机器人进入系统工程阶段，外加 DexReach 等三篇机器人控制新论文。</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-12</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-12.mp3" length="4347390" type="audio/mpeg"/>
+      <itunes:duration>4:30</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-11</title>
+      <description>三星灵巧手人形机器人 CES 首秀、Thor 全身力控拖车破纪录，外加三篇机器人控制新论文。</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-11</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-11.mp3" length="4853502" type="audio/mpeg"/>
+      <itunes:duration>5:02</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-10</title>
       <description>富士通多机器人协同操作系统发布，人形机器人出货量持续攀升；另有三篇新论文：MPC 在线异常恢复、冻结 VLA 策略推理时引导、人形机器人全身操作基准。</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
