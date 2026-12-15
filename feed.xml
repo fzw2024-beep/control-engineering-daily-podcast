@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-15</title>
+      <description>2026年12月15日控制工程、电机控制与运动控制前沿动态。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-15</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-15.mp3" length="5260388" type="audio/mpeg"/>
+      <itunes:duration>5:27</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-14</title>
       <description>三相氮化镓驱动钻进人形机器人手腕与手指、一体化关节执行器成整机瓶颈，外加 BodyHarness、Motion2Force 与弹性执行器自适应控制三篇论文。</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
