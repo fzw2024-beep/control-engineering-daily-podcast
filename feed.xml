@@ -20,6 +20,30 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-18</title>
+      <description>RomoDynamics 行星执行器模组、Ingenia 水下伺服驱动，以及无力传感器导纳控制、HOI2ROI、MooM 三篇机器人控制论文。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-18</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-18.mp3" length="4775780" type="audio/mpeg"/>
+      <itunes:duration>4:57</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-17</title>
+      <description>Nord 分布式电机驱动系统、施耐德与台达战略研发合作，外加 PMSM 自适应滑模、任务状态能量场与 DIRECT 人形控制三篇论文。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-17.mp3" length="4913252" type="audio/mpeg"/>
+      <itunes:duration>5:05</itunes:duration>
+    </item>
+    <item>
+      <title>控制工程前沿日报 2026-12-16</title>
+      <description>ABB 开放四毫秒级外部运动接口、Elmos 单芯片集成电机控制测量与功率级，外加双向氮化镓电流源逆变器、Sys0.5 与 RoboMo 三篇论文。</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-16</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-16.mp3" length="5346020" type="audio/mpeg"/>
+      <itunes:duration>5:32</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-15</title>
       <description>2026年12月15日控制工程、电机控制与运动控制前沿动态。</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
