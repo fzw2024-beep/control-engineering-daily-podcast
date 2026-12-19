@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-19</title>
+      <description>ADI 灵巧手全集成伺服驱控芯片、Bison 步进电机全球供货，以及 DAS-Sim2Real、TO-MPPI 与四旋翼 Koopman 建模三篇论文。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-19</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-19.mp3" length="5006180" type="audio/mpeg"/>
+      <itunes:duration>5:11</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-18</title>
       <description>RomoDynamics 行星执行器模组、Ingenia 水下伺服驱动，以及无力传感器导纳控制、HOI2ROI、MooM 三篇机器人控制论文。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
