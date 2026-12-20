@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-20</title>
+      <description>九部门人形机器人标准体系指南、RomoDynamics 开源行星执行器，以及 URA、ForceLab 与无力传感器计算力矩控制三篇论文。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-20</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-20.mp3" length="5314148" type="audio/mpeg"/>
+      <itunes:duration>5:30</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-19</title>
       <description>ADI 灵巧手全集成伺服驱控芯片、Bison 步进电机全球供货，以及 DAS-Sim2Real、TO-MPPI 与四旋翼 Koopman 建模三篇论文。</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
