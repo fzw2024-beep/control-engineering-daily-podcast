@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-21</title>
+      <description>众擎 T800 三周空翻与 ROBOTIS 开源人形平台 AI Sapiens，以及 SuperServo、积分方向遗忘自适应控制与 SOFT-VLA 三篇论文。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-21</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-21.mp3" length="4131428" type="audio/mpeg"/>
+      <itunes:duration>4:17</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-20</title>
       <description>九部门人形机器人标准体系指南、RomoDynamics 开源行星执行器，以及 URA、ForceLab 与无力传感器计算力矩控制三篇论文。</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
