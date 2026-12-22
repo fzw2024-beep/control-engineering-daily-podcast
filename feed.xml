@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-22</title>
+      <description>优必选 Thinker-RSI 全身控制、人形机器人 MCU 专用化，以及零振动输入整形、软体机器人规划与集群搬运三篇 arXiv 论文。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-22</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-22.mp3" length="4629092" type="audio/mpeg"/>
+      <itunes:duration>4:48</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-21</title>
       <description>众擎 T800 三周空翻与 ROBOTIS 开源人形平台 AI Sapiens，以及 SuperServo、积分方向遗忘自适应控制与 SOFT-VLA 三篇论文。</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
