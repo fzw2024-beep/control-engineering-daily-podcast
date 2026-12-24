@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-24</title>
+      <description>Futronic 三合一关节模组、安川双臂机器人扩大交付，以及 RGBMimic、全身协调综述与扰动智能三篇 arXiv 论文。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-24</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-24.mp3" length="5602532" type="audio/mpeg"/>
+      <itunes:duration>5:48</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-23</title>
       <description>英诺赛科氮化镓关节模组、优必选与西门子控制—结构联合仿真，以及 SIMON、CoLM 与非线性 ISS 小增益综述三篇 arXiv 论文。</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
