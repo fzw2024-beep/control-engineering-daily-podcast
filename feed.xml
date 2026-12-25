@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-25</title>
+      <description>瑞萨与 Atom 合作开发人形机器人芯片、EPC 氮化镓器件量产，以及 ReTone、MimicNow 与控制不变集近似三篇 arXiv 论文。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-25</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-25.mp3" length="5212772" type="audio/mpeg"/>
+      <itunes:duration>5:24</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-24</title>
       <description>Futronic 三合一关节模组、安川双臂机器人扩大交付，以及 RGBMimic、全身协调综述与扰动智能三篇 arXiv 论文。</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
