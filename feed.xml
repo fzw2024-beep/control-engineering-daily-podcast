@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-26</title>
+      <description>钛虎 PG 系列行星关节模组、宇树关节编码器避磁干扰专利，以及 EmbodiedPerf、SteerWBC 与电机设计共形预测三篇 arXiv 论文。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-26</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-26.mp3" length="5158628" type="audio/mpeg"/>
+      <itunes:duration>5:21</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-25</title>
       <description>瑞萨与 Atom 合作开发人形机器人芯片、EPC 氮化镓器件量产，以及 ReTone、MimicNow 与控制不变集近似三篇 arXiv 论文。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
