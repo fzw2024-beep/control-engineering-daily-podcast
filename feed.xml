@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-29</title>
+      <description>英飞凌四电机 MCU 与因时科技灵巧手融资，加上 Body-of-Thought、脑身模型和九自由度混合机械臂三篇论文。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-29</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-29.mp3" length="4204388" type="audio/mpeg"/>
+      <itunes:duration>4:21</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-28</title>
       <description>具身机器人全链协同与灵巧手量产关口、富士康与川崎机器人合资，以及 RoboChief、Motion World Models 与计算力矩控制三篇论文。</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
