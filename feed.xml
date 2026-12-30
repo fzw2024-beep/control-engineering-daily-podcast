@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-30</title>
+      <description>无磁体无电刷电机、ADI关节端硬件伺服芯片，以及MagpieBridge电机拓扑设计、SSPARC人形流式控制与运动世界模型三篇新论文。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-30</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-30.mp3" length="4543460" type="audio/mpeg"/>
+      <itunes:duration>4:42</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-29</title>
       <description>英飞凌四电机 MCU 与因时科技灵巧手融资，加上 Body-of-Thought、脑身模型和九自由度混合机械臂三篇论文。</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
