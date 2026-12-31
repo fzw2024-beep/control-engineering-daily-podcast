@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2026-12-31</title>
+      <description>小米机器人基础模型与优必选盐城集群订单，加上统一动作协议、DuoFrame 分层转向与形态-控制协同设计三篇新论文。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-31</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2026-12-31.mp3" length="5376740" type="audio/mpeg"/>
+      <itunes:duration>5:34</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-30</title>
       <description>无磁体无电刷电机、ADI关节端硬件伺服芯片，以及MagpieBridge电机拓扑设计、SSPARC人形流式控制与运动世界模型三篇新论文。</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
