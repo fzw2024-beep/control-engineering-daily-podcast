@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2027-01-01</title>
+      <description>CES机器人执行器订单争夺与Atlas无人机电机效率自测，加上OpenMotion控制器基准、PreMo轨迹解码与多腿非对称运动学三篇新论文。</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2027-01-01</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2027-01-01.mp3" length="5309540" type="audio/mpeg"/>
+      <itunes:duration>5:30</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2026-12-31</title>
       <description>小米机器人基础模型与优必选盐城集群订单，加上统一动作协议、DuoFrame 分层转向与形态-控制协同设计三篇新论文。</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
