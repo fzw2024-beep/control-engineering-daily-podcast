@@ -20,6 +20,14 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>控制工程前沿日报 2027-01-02</title>
+      <description>Fluxmotion的PCB轴向磁通电机与富士康川崎机器人合资分工，加上Signal-MPC、AnthroVLA与EchoLoco三篇运动执行论文。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">2027-01-02</guid>
+      <enclosure url="https://fzw2024-beep.github.io/control-engineering-daily-podcast/episodes/2027-01-02.mp3" length="5386340" type="audio/mpeg"/>
+      <itunes:duration>5:35</itunes:duration>
+    </item>
+    <item>
       <title>控制工程前沿日报 2027-01-01</title>
       <description>CES机器人执行器订单争夺与Atlas无人机电机效率自测，加上OpenMotion控制器基准、PreMo轨迹解码与多腿非对称运动学三篇新论文。</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
